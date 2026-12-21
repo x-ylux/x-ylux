@@ -1,16 +1,20 @@
-## Hi there 👋
+Mahi Sharma | AI & DS'29
 
-<!--
-**x-ylux/x-ylux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Works
 
-Here are some ideas to get you started:
+Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Carbon Footprint · TypeScript
+Building a solution that helps individuals track and reduce their carbon footprint through simple actions and personalised insights.
+
+CiviQ - Hyperlocal Problem Solver · TypeScript
+Working on an environment-focused solution to address hyperlocal challenges.
+
+FIFA Stadium · TypeScript
+Developing a GenAI-powered solution to improve stadium operations and enhance experiences for fans, organisers and venue staff.
+
+Vayura · Python
+An air-quality awareness platform combining live and historical AQI information with practical recommendations.
+
+RescueRelay · TypeScript
+A food-rescue initiative connecting restaurants with surplus food to community kitchens and animal shelters.
